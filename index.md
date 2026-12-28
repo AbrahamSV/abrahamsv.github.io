@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-# Hi, I'm Abraham Sanchez 👋
+# I'm Abraham Sanchez 
 
  I am a PhD in Cognitive Neuroscience with a quantitative, methods-driven profile: designing and analysing complex, high-dimensional datasets to explain, model, and predict behaviour and neural activity. 
 
